@@ -34,11 +34,3 @@ https://drive.google.com/file/d/15mFL8sh0t5LNbhDx6XIKGti-vQHhwa3f/view?usp=shari
 4. **Immutable Audit Logging:** Uses a custom blockchain implementation to securely log all identified paths and simulations.
 5. **Dynamic Visualizations:** Generates rich, color-coded network graphs showing risk gradients, path highlighting, and BFS spread layers.
 
-## 💻 How to Run
-
-1. Ensure you have Python 3.8+ installed.
-2. Install the required dependencies (e.g., `streamlit`, `networkx`, `matplotlib`).
-3. Run the application:
-   ```bash
-   python -m streamlit run ui.py
-   ```
