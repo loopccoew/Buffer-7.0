@@ -1,0 +1,17 @@
+{
+  "name": "agroyukti",
+  "version": "1.0.0",
+  "description": "Farming social platform for Indian farmers - DSA-powered backend",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "node backend/server.js & sleep 2 && curl -s http://localhost:4000/api/dsa/info | python3 -m json.tool"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
