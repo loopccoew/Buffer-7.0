@@ -1,0 +1,285 @@
+{
+  "info": {
+    "name": "ShadeRoute API",
+    "description": "Collection of all ShadeRoute Backend API endpoints",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "Health & Status",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/health",
+              "host": ["{{base_url}}"],
+              "path": ["health"]
+            },
+            "description": "Verify that ShadeRoute backend is running"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Graph Data",
+      "item": [
+        {
+          "name": "Get All Nodes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/nodes",
+              "host": ["{{base_url}}"],
+              "path": ["nodes"]
+            },
+            "description": "Retrieve all 15 nodes (locations) in the network"
+          }
+        },
+        {
+          "name": "Get All Edges",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/edges",
+              "host": ["{{base_url}}"],
+              "path": ["edges"]
+            },
+            "description": "Retrieve all edges (roads) with their metrics"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Route Finding",
+      "item": [
+        {
+          "name": "Find All Routes (Gate to Bus Stop)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/routes?start=1&end=8",
+              "host": ["{{base_url}}"],
+              "path": ["routes"],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "1"
+                },
+                {
+                  "key": "end",
+                  "value": "8"
+                }
+              ]
+            },
+            "description": "Get fastest, coolest, and balanced routes from Main Gate (1) to Bus Stop (8)"
+          }
+        },
+        {
+          "name": "Find Routes (Canteen to Park)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/routes?start=4&end=6",
+              "host": ["{{base_url}}"],
+              "path": ["routes"],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "4"
+                },
+                {
+                  "key": "end",
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Get all route types from Canteen (4) to Central Park (6)"
+          }
+        },
+        {
+          "name": "Find Routes (Library to Sports)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/routes?start=2&end=10",
+              "host": ["{{base_url}}"],
+              "path": ["routes"],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "2"
+                },
+                {
+                  "key": "end",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Get all route types from Library (2) to Sports Ground (10)"
+          }
+        },
+        {
+          "name": "Get Heatmap Data",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/heatmap",
+              "host": ["{{base_url}}"],
+              "path": ["heatmap"]
+            },
+            "description": "Retrieve all roads with heat, pollution, shade & tree density for map coloring"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tree Plantation Planner",
+      "item": [
+        {
+          "name": "Get All Roads Prioritized",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/planner/tree-priority",
+              "host": ["{{base_url}}"],
+              "path": ["planner", "tree-priority"]
+            },
+            "description": "Get all roads sorted by tree plantation urgency (highest to lowest)"
+          }
+        },
+        {
+          "name": "Get Top 5 Priority Roads",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/planner/top-priority?limit=5",
+              "host": ["{{base_url}}"],
+              "path": ["planner", "top-priority"],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "Get top 5 roads that need trees most urgently"
+          }
+        },
+        {
+          "name": "Get Top 10 Priority Roads",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/planner/top-priority?limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["planner", "top-priority"],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Get top 10 roads that need trees most urgently"
+          }
+        },
+        {
+          "name": "Get Planner Statistics",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/planner/statistics",
+              "host": ["{{base_url}}"],
+              "path": ["planner", "statistics"]
+            },
+            "description": "Get aggregated statistics about tree plantation needs"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Error Scenarios",
+      "item": [
+        {
+          "name": "Invalid Node ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/routes?start=999&end=1",
+              "host": ["{{base_url}}"],
+              "path": ["routes"],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "999"
+                },
+                {
+                  "key": "end",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Test error handling with invalid node ID"
+          }
+        },
+        {
+          "name": "Same Start and End",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/routes?start=1&end=1",
+              "host": ["{{base_url}}"],
+              "path": ["routes"],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "1"
+                },
+                {
+                  "key": "end",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Test error handling when start equals end"
+          }
+        },
+        {
+          "name": "Missing Query Parameters",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/routes",
+              "host": ["{{base_url}}"],
+              "path": ["routes"]
+            },
+            "description": "Test error handling with missing start/end parameters"
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080/api",
+      "type": "string"
+    }
+  ]
+}
