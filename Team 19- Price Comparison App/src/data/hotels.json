@@ -1,0 +1,394 @@
+[
+  {
+    "hotel_id": "h001",
+    "hotel_name": "Hyatt Pune",
+    "city": "Pune",
+    "locality": "Kalyani Nagar",
+    "star_rating": 5,
+    "total_reviews": 4200,
+    "image_url": "https://via.placeholder.com/400x250?text=Hyatt+Pune",
+    "amenities": ["wifi", "pool", "gym", "parking", "spa", "restaurant", "bar", "concierge"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 8499,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 7224,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": false,
+        "platform_rating": 4.6,
+        "rooms_left": 8
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 8999,
+        "platform_discount_percent": 10,
+        "final_price_per_night": 8099,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 48,
+        "breakfast_included": true,
+        "platform_rating": 4.5,
+        "rooms_left": 5
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 7999,
+        "platform_discount_percent": 20,
+        "final_price_per_night": 6399,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 4.2,
+        "rooms_left": 12
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 8299,
+        "platform_discount_percent": 12,
+        "final_price_per_night": 7303,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": false,
+        "platform_rating": 4.4,
+        "rooms_left": 10
+      }
+    ]
+  },
+  {
+    "hotel_id": "h002",
+    "hotel_name": "FabHotel Prime Ashoka",
+    "city": "Pune",
+    "locality": "Koregaon Park",
+    "star_rating": 3,
+    "total_reviews": 3100,
+    "image_url": "https://via.placeholder.com/400x250?text=FabHotel+Ashoka",
+    "amenities": ["wifi", "parking", "restaurant", "ac_rooms"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 2199,
+        "platform_discount_percent": 20,
+        "final_price_per_night": 1759,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": true,
+        "platform_rating": 3.9,
+        "rooms_left": 15
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 2499,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 2124,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": true,
+        "platform_rating": 3.8,
+        "rooms_left": 10
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 1699,
+        "platform_discount_percent": 25,
+        "final_price_per_night": 1274,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 3.5,
+        "rooms_left": 20
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 2099,
+        "platform_discount_percent": 18,
+        "final_price_per_night": 1721,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 12,
+        "breakfast_included": true,
+        "platform_rating": 3.7,
+        "rooms_left": 8
+      }
+    ]
+  },
+  {
+    "hotel_id": "h003",
+    "hotel_name": "Treebo Trend City Inn",
+    "city": "Pune",
+    "locality": "Shivajinagar",
+    "star_rating": 2,
+    "total_reviews": 1800,
+    "image_url": "https://via.placeholder.com/400x250?text=Treebo+City+Inn",
+    "amenities": ["wifi", "ac_rooms", "tv"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 1299,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 1104,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 12,
+        "breakfast_included": false,
+        "platform_rating": 3.6,
+        "rooms_left": 18
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 1399,
+        "platform_discount_percent": 10,
+        "final_price_per_night": 1259,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": false,
+        "platform_rating": 3.5,
+        "rooms_left": 12
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 999,
+        "platform_discount_percent": 20,
+        "final_price_per_night": 799,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 3.2,
+        "rooms_left": 25
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 1249,
+        "platform_discount_percent": 12,
+        "final_price_per_night": 1099,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 12,
+        "breakfast_included": false,
+        "platform_rating": 3.4,
+        "rooms_left": 14
+      }
+    ]
+  },
+  {
+    "hotel_id": "h004",
+    "hotel_name": "Taj Holiday Village",
+    "city": "Goa",
+    "locality": "Candolim Beach",
+    "star_rating": 5,
+    "total_reviews": 8900,
+    "image_url": "https://via.placeholder.com/400x250?text=Taj+Goa",
+    "amenities": ["wifi", "pool", "gym", "parking", "spa", "restaurant", "bar", "beach_access"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 14999,
+        "platform_discount_percent": 10,
+        "final_price_per_night": 13499,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 48,
+        "breakfast_included": false,
+        "platform_rating": 4.8,
+        "rooms_left": 6
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 15999,
+        "platform_discount_percent": 8,
+        "final_price_per_night": 14719,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 72,
+        "breakfast_included": true,
+        "platform_rating": 4.7,
+        "rooms_left": 4
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 13999,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 11899,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 4.5,
+        "rooms_left": 9
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 14499,
+        "platform_discount_percent": 12,
+        "final_price_per_night": 12759,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": false,
+        "platform_rating": 4.6,
+        "rooms_left": 7
+      }
+    ]
+  },
+  {
+    "hotel_id": "h005",
+    "hotel_name": "Zostel Goa",
+    "city": "Goa",
+    "locality": "Anjuna",
+    "star_rating": 2,
+    "total_reviews": 5600,
+    "image_url": "https://via.placeholder.com/400x250?text=Zostel+Goa",
+    "amenities": ["wifi", "pool", "common_kitchen", "bike_rental", "social_events"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 799,
+        "platform_discount_percent": 10,
+        "final_price_per_night": 719,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": false,
+        "platform_rating": 4.5,
+        "rooms_left": 30
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 849,
+        "platform_discount_percent": 5,
+        "final_price_per_night": 807,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 48,
+        "breakfast_included": false,
+        "platform_rating": 4.4,
+        "rooms_left": 22
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 699,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 594,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 4.0,
+        "rooms_left": 40
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 779,
+        "platform_discount_percent": 8,
+        "final_price_per_night": 717,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": false,
+        "platform_rating": 4.3,
+        "rooms_left": 28
+      }
+    ]
+  },
+  {
+    "hotel_id": "h006",
+    "hotel_name": "Lemon Tree Hotel",
+    "city": "Bangalore",
+    "locality": "Electronic City",
+    "star_rating": 4,
+    "total_reviews": 6200,
+    "image_url": "https://via.placeholder.com/400x250?text=Lemon+Tree+Bangalore",
+    "amenities": ["wifi", "pool", "gym", "parking", "restaurant", "bar"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 4999,
+        "platform_discount_percent": 20,
+        "final_price_per_night": 3999,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": true,
+        "platform_rating": 4.3,
+        "rooms_left": 11
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 5499,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 4674,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 48,
+        "breakfast_included": true,
+        "platform_rating": 4.2,
+        "rooms_left": 8
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 4499,
+        "platform_discount_percent": 25,
+        "final_price_per_night": 3374,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 3.9,
+        "rooms_left": 16
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 4799,
+        "platform_discount_percent": 18,
+        "final_price_per_night": 3935,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": true,
+        "platform_rating": 4.1,
+        "rooms_left": 13
+      }
+    ]
+  },
+  {
+    "hotel_id": "h007",
+    "hotel_name": "Ibis Styles New Delhi",
+    "city": "Delhi",
+    "locality": "Aerocity",
+    "star_rating": 3,
+    "total_reviews": 7100,
+    "image_url": "https://via.placeholder.com/400x250?text=Ibis+Delhi",
+    "amenities": ["wifi", "gym", "restaurant", "airport_shuttle", "parking"],
+    "listings": [
+      {
+        "platform": "MakeMyTrip",
+        "price_per_night": 3799,
+        "platform_discount_percent": 18,
+        "final_price_per_night": 3115,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": true,
+        "platform_rating": 4.2,
+        "rooms_left": 20
+      },
+      {
+        "platform": "Booking",
+        "price_per_night": 4099,
+        "platform_discount_percent": 12,
+        "final_price_per_night": 3607,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 48,
+        "breakfast_included": true,
+        "platform_rating": 4.1,
+        "rooms_left": 14
+      },
+      {
+        "platform": "OYO",
+        "price_per_night": 3299,
+        "platform_discount_percent": 22,
+        "final_price_per_night": 2573,
+        "free_cancellation": false,
+        "cancellation_deadline_hours": 0,
+        "breakfast_included": false,
+        "platform_rating": 3.8,
+        "rooms_left": 28
+      },
+      {
+        "platform": "Goibibo",
+        "price_per_night": 3599,
+        "platform_discount_percent": 15,
+        "final_price_per_night": 3059,
+        "free_cancellation": true,
+        "cancellation_deadline_hours": 24,
+        "breakfast_included": true,
+        "platform_rating": 4.0,
+        "rooms_left": 17
+      }
+    ]
+  }
+]

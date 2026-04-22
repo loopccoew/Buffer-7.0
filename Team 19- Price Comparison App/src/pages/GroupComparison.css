@@ -1,0 +1,10 @@
+.voting-section {
+  background: rgba(255,255,255,0.02);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  margin-top: 2rem;
+}
+
+.voting-section h3 {
+  color: var(--primary-color);
+}

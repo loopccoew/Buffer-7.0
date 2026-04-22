@@ -1,0 +1,434 @@
+[
+  {
+    "item_id": "fd001",
+    "dish_name": "Vada Pav",
+    "restaurant_name": "Prakash Shabari",
+    "cuisine_type": "Street Food",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 49,
+        "delivery_fee": 30,
+        "platform_discount_percent": 20,
+        "coupon_code": "SWIGGY20",
+        "coupon_discount_amount": 30,
+        "final_price": 49,
+        "delivery_time_mins": 20,
+        "restaurant_rating_on_platform": 4.5,
+        "total_ratings_on_platform": 8900,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 49,
+        "delivery_fee": 25,
+        "platform_discount_percent": 10,
+        "coupon_code": "ZOM10",
+        "coupon_discount_amount": 15,
+        "final_price": 59,
+        "delivery_time_mins": 25,
+        "restaurant_rating_on_platform": 4.4,
+        "total_ratings_on_platform": 11200,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd002",
+    "dish_name": "Chicken Biryani",
+    "restaurant_name": "Cafe Goodluck",
+    "cuisine_type": "Mughlai",
+    "city": "Pune",
+    "is_veg": false,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 299,
+        "delivery_fee": 40,
+        "platform_discount_percent": 30,
+        "coupon_code": "NEWUSER30",
+        "coupon_discount_amount": 90,
+        "final_price": 249,
+        "delivery_time_mins": 35,
+        "restaurant_rating_on_platform": 4.3,
+        "total_ratings_on_platform": 14500,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 279,
+        "delivery_fee": 35,
+        "platform_discount_percent": 25,
+        "coupon_code": "ZOM25",
+        "coupon_discount_amount": 70,
+        "final_price": 244,
+        "delivery_time_mins": 40,
+        "restaurant_rating_on_platform": 4.2,
+        "total_ratings_on_platform": 18900,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd003",
+    "dish_name": "Masala Dosa",
+    "restaurant_name": "Vaishali Restaurant",
+    "cuisine_type": "South Indian",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 149,
+        "delivery_fee": 30,
+        "platform_discount_percent": 20,
+        "coupon_code": "SWIGGY20",
+        "coupon_discount_amount": 30,
+        "final_price": 149,
+        "delivery_time_mins": 30,
+        "restaurant_rating_on_platform": 4.6,
+        "total_ratings_on_platform": 22000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 159,
+        "delivery_fee": 25,
+        "platform_discount_percent": 15,
+        "coupon_code": "ZOM15",
+        "coupon_discount_amount": 24,
+        "final_price": 160,
+        "delivery_time_mins": 35,
+        "restaurant_rating_on_platform": 4.5,
+        "total_ratings_on_platform": 28000,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd004",
+    "dish_name": "Butter Chicken + Naan (2pcs)",
+    "restaurant_name": "Spice Kitchen FC Road",
+    "cuisine_type": "North Indian",
+    "city": "Pune",
+    "is_veg": false,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 399,
+        "delivery_fee": 40,
+        "platform_discount_percent": 25,
+        "coupon_code": "FEAST25",
+        "coupon_discount_amount": 100,
+        "final_price": 339,
+        "delivery_time_mins": 40,
+        "restaurant_rating_on_platform": 4.2,
+        "total_ratings_on_platform": 9800,
+        "surge_active": true
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 379,
+        "delivery_fee": 35,
+        "platform_discount_percent": 20,
+        "coupon_code": "ZOM20",
+        "coupon_discount_amount": 76,
+        "final_price": 338,
+        "delivery_time_mins": 45,
+        "restaurant_rating_on_platform": 4.1,
+        "total_ratings_on_platform": 12300,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd005",
+    "dish_name": "Whopper Burger",
+    "restaurant_name": "Burger King",
+    "cuisine_type": "Fast Food",
+    "city": "Pune",
+    "is_veg": false,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 229,
+        "delivery_fee": 30,
+        "platform_discount_percent": 15,
+        "coupon_code": "BKSWIGGY",
+        "coupon_discount_amount": 34,
+        "final_price": 225,
+        "delivery_time_mins": 25,
+        "restaurant_rating_on_platform": 4.0,
+        "total_ratings_on_platform": 31000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 229,
+        "delivery_fee": 25,
+        "platform_discount_percent": 20,
+        "coupon_code": "BK20ZOM",
+        "coupon_discount_amount": 46,
+        "final_price": 208,
+        "delivery_time_mins": 30,
+        "restaurant_rating_on_platform": 3.9,
+        "total_ratings_on_platform": 38000,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd006",
+    "dish_name": "Paneer Tikka Masala + Rice",
+    "restaurant_name": "Hotel Shreyas",
+    "cuisine_type": "North Indian",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 279,
+        "delivery_fee": 35,
+        "platform_discount_percent": 30,
+        "coupon_code": "SWIGGY30",
+        "coupon_discount_amount": 84,
+        "final_price": 230,
+        "delivery_time_mins": 35,
+        "restaurant_rating_on_platform": 4.4,
+        "total_ratings_on_platform": 6700,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 259,
+        "delivery_fee": 30,
+        "platform_discount_percent": 25,
+        "coupon_code": "ZOM25",
+        "coupon_discount_amount": 65,
+        "final_price": 224,
+        "delivery_time_mins": 38,
+        "restaurant_rating_on_platform": 4.3,
+        "total_ratings_on_platform": 8900,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd007",
+    "dish_name": "Pav Bhaji",
+    "restaurant_name": "Durga Cafe",
+    "cuisine_type": "Street Food",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 99,
+        "delivery_fee": 25,
+        "platform_discount_percent": 10,
+        "coupon_code": "SWIGGY10",
+        "coupon_discount_amount": 10,
+        "final_price": 114,
+        "delivery_time_mins": 20,
+        "restaurant_rating_on_platform": 4.3,
+        "total_ratings_on_platform": 5600,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 89,
+        "delivery_fee": 20,
+        "platform_discount_percent": 15,
+        "coupon_code": "ZOM15",
+        "coupon_discount_amount": 13,
+        "final_price": 96,
+        "delivery_time_mins": 22,
+        "restaurant_rating_on_platform": 4.2,
+        "total_ratings_on_platform": 7200,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd008",
+    "dish_name": "Chicken Shawarma Roll",
+    "restaurant_name": "Marhaba Shawarma",
+    "cuisine_type": "Lebanese",
+    "city": "Pune",
+    "is_veg": false,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 149,
+        "delivery_fee": 30,
+        "platform_discount_percent": 20,
+        "coupon_code": "SHAWARMA20",
+        "coupon_discount_amount": 30,
+        "final_price": 149,
+        "delivery_time_mins": 28,
+        "restaurant_rating_on_platform": 4.5,
+        "total_ratings_on_platform": 12000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 139,
+        "delivery_fee": 25,
+        "platform_discount_percent": 10,
+        "coupon_code": "ZOM10",
+        "coupon_discount_amount": 14,
+        "final_price": 150,
+        "delivery_time_mins": 30,
+        "restaurant_rating_on_platform": 4.4,
+        "total_ratings_on_platform": 15600,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd009",
+    "dish_name": "Cold Coffee Large",
+    "restaurant_name": "Cafe Coffee Day",
+    "cuisine_type": "Cafe",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 199,
+        "delivery_fee": 25,
+        "platform_discount_percent": 15,
+        "coupon_code": "COFFEESWIGGY",
+        "coupon_discount_amount": 30,
+        "final_price": 194,
+        "delivery_time_mins": 18,
+        "restaurant_rating_on_platform": 3.8,
+        "total_ratings_on_platform": 19000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 189,
+        "delivery_fee": 20,
+        "platform_discount_percent": 20,
+        "coupon_code": "ZOMCOFFEE",
+        "coupon_discount_amount": 38,
+        "final_price": 171,
+        "delivery_time_mins": 22,
+        "restaurant_rating_on_platform": 3.7,
+        "total_ratings_on_platform": 23000,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd010",
+    "dish_name": "Farmhouse Pizza (Medium)",
+    "restaurant_name": "Domino's Pizza",
+    "cuisine_type": "Pizza",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 379,
+        "delivery_fee": 35,
+        "platform_discount_percent": 25,
+        "coupon_code": "PIZZASWIGGY",
+        "coupon_discount_amount": 95,
+        "final_price": 319,
+        "delivery_time_mins": 30,
+        "restaurant_rating_on_platform": 4.2,
+        "total_ratings_on_platform": 42000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 359,
+        "delivery_fee": 30,
+        "platform_discount_percent": 20,
+        "coupon_code": "ZOMPIZZA",
+        "coupon_discount_amount": 72,
+        "final_price": 317,
+        "delivery_time_mins": 28,
+        "restaurant_rating_on_platform": 4.1,
+        "total_ratings_on_platform": 55000,
+        "surge_active": true
+      }
+    ]
+  },
+  {
+    "item_id": "fd011",
+    "dish_name": "Misal Pav",
+    "restaurant_name": "Bedekar Misal",
+    "cuisine_type": "Maharashtrian",
+    "city": "Pune",
+    "is_veg": true,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 129,
+        "delivery_fee": 30,
+        "platform_discount_percent": 10,
+        "coupon_code": "SWIGGY10",
+        "coupon_discount_amount": 13,
+        "final_price": 146,
+        "delivery_time_mins": 25,
+        "restaurant_rating_on_platform": 4.7,
+        "total_ratings_on_platform": 31000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 119,
+        "delivery_fee": 20,
+        "platform_discount_percent": 15,
+        "coupon_code": "ZOM15",
+        "coupon_discount_amount": 18,
+        "final_price": 121,
+        "delivery_time_mins": 28,
+        "restaurant_rating_on_platform": 4.6,
+        "total_ratings_on_platform": 38000,
+        "surge_active": false
+      }
+    ]
+  },
+  {
+    "item_id": "fd012",
+    "dish_name": "Chicken Wings (6 pcs)",
+    "restaurant_name": "KFC",
+    "cuisine_type": "Fast Food",
+    "city": "Pune",
+    "is_veg": false,
+    "listings": [
+      {
+        "platform": "Swiggy",
+        "item_price": 249,
+        "delivery_fee": 30,
+        "platform_discount_percent": 20,
+        "coupon_code": "KFCSWIGGY",
+        "coupon_discount_amount": 50,
+        "final_price": 229,
+        "delivery_time_mins": 30,
+        "restaurant_rating_on_platform": 4.0,
+        "total_ratings_on_platform": 28000,
+        "surge_active": false
+      },
+      {
+        "platform": "Zomato",
+        "item_price": 239,
+        "delivery_fee": 25,
+        "platform_discount_percent": 25,
+        "coupon_code": "KFCZOM",
+        "coupon_discount_amount": 60,
+        "final_price": 204,
+        "delivery_time_mins": 32,
+        "restaurant_rating_on_platform": 3.9,
+        "total_ratings_on_platform": 34000,
+        "surge_active": false
+      }
+    ]
+  }
+]
