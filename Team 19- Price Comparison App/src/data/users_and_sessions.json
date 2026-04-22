@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "user_id": "u001",
+      "name": "Aarav Joshi",
+      "email": "aarav.joshi@mitpune.edu.in",
+      "password_hash": "hashed_password_demo",
+      "city": "Pune",
+      "college": "MIT Pune",
+      "default_weights": { "price": 0.6, "rating": 0.25, "speed": 0.15 },
+      "saved_comparisons": ["cmp001", "cmp002"],
+      "alerts": [
+        { "product_id": "p004", "target_price": 50000, "created_at": "2025-04-10" },
+        { "product_id": "p001", "target_price": 17000, "created_at": "2025-04-15" }
+      ],
+      "purchases": [
+        {
+          "product_id": "p002",
+          "platform": "Flipkart",
+          "purchase_price": 1199,
+          "purchase_date": "2025-04-16"
+        }
+      ]
+    },
+    {
+      "user_id": "u002",
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@coeppune.ac.in",
+      "password_hash": "hashed_password_demo",
+      "city": "Pune",
+      "college": "COEP Pune",
+      "default_weights": { "price": 0.4, "rating": 0.4, "speed": 0.2 },
+      "saved_comparisons": ["cmp003"],
+      "alerts": [
+        { "product_id": "p003", "target_price": 15500, "created_at": "2025-04-12" }
+      ],
+      "purchases": []
+    },
+    {
+      "user_id": "u003",
+      "name": "Rohan Patil",
+      "email": "rohan.patil@vit.edu",
+      "password_hash": "hashed_password_demo",
+      "city": "Pune",
+      "college": "VIT Pune",
+      "default_weights": { "price": 0.5, "rating": 0.3, "speed": 0.2 },
+      "saved_comparisons": [],
+      "alerts": [],
+      "purchases": [
+        {
+          "product_id": "p007",
+          "platform": "Amazon",
+          "purchase_price": 3499,
+          "purchase_date": "2025-04-18"
+        }
+      ]
+    },
+    {
+      "user_id": "u004",
+      "name": "Priya Deshmukh",
+      "email": "priya.deshmukh@gmail.com",
+      "password_hash": "hashed_password_demo",
+      "city": "Pune",
+      "college": "SPPU",
+      "default_weights": { "price": 0.35, "rating": 0.45, "speed": 0.2 },
+      "saved_comparisons": ["cmp004", "cmp005"],
+      "alerts": [
+        { "product_id": "p005", "target_price": 1999, "created_at": "2025-04-08" }
+      ],
+      "purchases": []
+    }
+  ],
+
+  "saved_comparisons": [
+    {
+      "comparison_id": "cmp001",
+      "user_id": "u001",
+      "query": "OnePlus Nord CE 3 Lite",
+      "category": "ecommerce",
+      "timestamp": "2025-04-15T14:32:00Z",
+      "best_pick_platform": "Flipkart",
+      "weights_used": { "price": 0.6, "rating": 0.25, "speed": 0.15 }
+    },
+    {
+      "comparison_id": "cmp002",
+      "user_id": "u001",
+      "query": "Pune to Goa",
+      "category": "travel",
+      "timestamp": "2025-04-10T09:15:00Z",
+      "best_pick_platform": "Goibibo",
+      "weights_used": { "price": 0.5, "rating": 0.3, "speed": 0.2 }
+    },
+    {
+      "comparison_id": "cmp003",
+      "user_id": "u002",
+      "query": "Masala Dosa Vaishali",
+      "category": "food",
+      "timestamp": "2025-04-19T19:45:00Z",
+      "best_pick_platform": "Swiggy",
+      "weights_used": { "price": 0.4, "rating": 0.4, "speed": 0.2 }
+    },
+    {
+      "comparison_id": "cmp004",
+      "user_id": "u004",
+      "query": "HP 15s Laptop",
+      "category": "ecommerce",
+      "timestamp": "2025-04-12T11:20:00Z",
+      "best_pick_platform": "Flipkart",
+      "weights_used": { "price": 0.35, "rating": 0.45, "speed": 0.2 }
+    },
+    {
+      "comparison_id": "cmp005",
+      "user_id": "u004",
+      "query": "Pune to Delhi",
+      "category": "travel",
+      "timestamp": "2025-04-08T16:00:00Z",
+      "best_pick_platform": "Goibibo",
+      "weights_used": { "price": 0.35, "rating": 0.45, "speed": 0.2 }
+    }
+  ],
+
+  "group_sessions": [
+    {
+      "session_id": "grp001",
+      "created_by": "Aarav Joshi",
+      "query": "Pune to Goa",
+      "category": "travel",
+      "created_at": "2025-04-20T10:00:00Z",
+      "expires_at": "2025-04-20T11:00:00Z",
+      "participants": [
+        { "name": "Aarav", "vote": { "price_weight": 0.6, "rating_weight": 0.2, "speed_weight": 0.2 } },
+        { "name": "Sneha", "vote": { "price_weight": 0.3, "rating_weight": 0.5, "speed_weight": 0.2 } },
+        { "name": "Rohan", "vote": { "price_weight": 0.5, "rating_weight": 0.3, "speed_weight": 0.2 } }
+      ],
+      "aggregated_weights": { "price_weight": 0.47, "rating_weight": 0.33, "speed_weight": 0.20 },
+      "best_pick_result": {
+        "flight_id": "f012",
+        "airline": "IndiGo",
+        "platform": "Goibibo",
+        "price": 3299,
+        "reason": "Lowest group-weighted price with solid rating across all voters"
+      }
+    }
+  ],
+
+  "trending_searches": [
+    { "query": "OnePlus Nord CE 3 Lite", "category": "ecommerce", "search_count": 1420 },
+    { "query": "Pune to Goa", "category": "travel", "search_count": 980 },
+    { "query": "Misal Pav Bedekar", "category": "food", "search_count": 760 },
+    { "query": "boAt Airdopes 141", "category": "ecommerce", "search_count": 640 },
+    { "query": "Redmi Note 13", "category": "ecommerce", "search_count": 580 },
+    { "query": "HP Laptop i5", "category": "ecommerce", "search_count": 510 },
+    { "query": "Pune to Delhi", "category": "travel", "search_count": 490 },
+    { "query": "Chicken Biryani Cafe Goodluck", "category": "food", "search_count": 440 }
+  ]
+}

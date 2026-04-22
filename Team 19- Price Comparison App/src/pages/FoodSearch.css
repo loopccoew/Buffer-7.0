@@ -1,0 +1,76 @@
+.food-card {
+  margin-bottom: 2rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.food-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-glass);
+  background: rgba(0,0,0,0.2);
+}
+
+.food-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.food-header p {
+  color: var(--text-muted);
+}
+
+.platform-comparison {
+  display: flex;
+}
+
+.platform-col {
+  flex: 1;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.platform-col:first-child {
+  border-right: 1px solid var(--border-glass);
+}
+
+.plat-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.price-detail {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.final-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border-glass);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.winner {
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.winner-badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: var(--success);
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}

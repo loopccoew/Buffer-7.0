@@ -1,0 +1,53 @@
+.filter-sidebar {
+  padding: 1.5rem;
+  width: 280px;
+  flex-shrink: 0;
+  height: fit-content;
+  position: sticky;
+  top: 80px;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-glass);
+  padding-bottom: 1rem;
+}
+
+.btn-reset {
+  font-size: 0.875rem;
+  color: var(--primary-color);
+}
+
+.filter-section {
+  margin-bottom: 2rem;
+}
+
+.filter-section h4 {
+  margin-bottom: 0.25rem;
+  font-size: 1.1rem;
+}
+
+.filter-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.slider-group {
+  margin-bottom: 1.25rem;
+}
+
+.slider-group label {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  color: #e5e7eb;
+}
+
+.slider-group input[type=range] {
+  width: 100%;
+  accent-color: var(--primary-color);
+}
