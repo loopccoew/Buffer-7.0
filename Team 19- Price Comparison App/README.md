@@ -60,6 +60,28 @@ This project heavily utilizes DSA to ensure real-time performance without page r
 * **Icons:** Lucide React
 * **Routing:** React Router DOM
 
+## 🚀 Setup & Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone <your-repo-url>
+   cd <repository-name>
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **View the app:**
+   Open `http://localhost:5173` in your browser.
+
+
 ## Project Video
 [CompareAll ](https://drive.google.com/drive/folders/1hApVd3xcEogNA_opPAhq_d7IV8TpmZjC?usp=sharing)
 
