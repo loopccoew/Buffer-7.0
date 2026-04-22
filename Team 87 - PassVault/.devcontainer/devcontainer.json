@@ -1,0 +1,18 @@
+{
+  "name": "Password Manager Codespace",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/Buffer-7.0/Team 87 - PassVault/password-manager",
+  "postCreateCommand": "bash ../.devcontainer/install-mysql-client.sh || true",
+  "postStartCommand": "bash ../.devcontainer/start-app.sh --background || true",
+  "forwardPorts": [8080, 3306],
+  "portsAttributes": {
+    "8080": {
+      "label": "Password Manager App",
+      "onAutoForward": "openBrowserOnce"
+    },
+    "3306": {
+      "label": "MySQL"
+    }
+  }
+}
