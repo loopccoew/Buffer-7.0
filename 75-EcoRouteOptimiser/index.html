@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoRoute Optimizer | Sustainable Logistics DSA Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vis/4.21.0/vis.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/vis/4.21.0/vis.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 4L4 10V22L16 28L28 22V10L16 4Z" stroke="#2ecc71" stroke-width="2"/>
+                    <path d="M16 12L10 15V21L16 24L22 21V15L16 12Z" fill="#2ecc71" opacity="0.3"/>
+                </svg>
+                <h1>EcoRoute <span>Optimizer</span></h1>
+            </div>
+            <div class="header-stats">
+                <div class="stat-card">
+                    <span class="stat-label">Nodes</span>
+                    <span class="stat-value" id="nodeCount">12</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Edges</span>
+                    <span class="stat-value" id="edgeCount">20</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sidebar -->
+             <!-- Sidebar -->
+<aside class="sidebar">
+    <div class="control-panel">
+        <h2>Route Configuration</h2>
+        
+        <div class="input-group">
+            <label for="startNode">Start Location</label>
+            <select id="startNode" class="select-input">
+                <option value="Warehouse_A">Warehouse A (Main Hub)</option>
+                <option value="Warehouse_B">Warehouse B (North)</option>
+                <option value="Warehouse_C">Warehouse C (East)</option>
+            </select>
+        </div>
+
+        <!-- WAYPOINTS SECTION - NEW! -->
+        <div class="input-group">
+            <label>Waypoints (Optional)</label>
+            <div id="waypointsContainer">
+                <!-- Waypoints will be added here dynamically -->
+            </div>
+            <button class="btn-add-waypoint" id="addWaypointBtn">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Add Stop
+            </button>
+        </div>
+
+        <div class="input-group">
+            <label for="endNode">Final Destination</label>
+            <select id="endNode" class="select-input">
+                <option value="Store_1">Store 1 (Downtown)</option>
+                <option value="Store_2">Store 2 (Suburb)</option>
+                <option value="Store_3">Store 3 (Mall)</option>
+                <option value="Store_4">Store 4 (Plaza)</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="algorithm">Algorithm</label>
+            <select id="algorithm" class="select-input">
+                <option value="dijkstra">Dijkstra's Algorithm</option>
+                <option value="astar">A* Search Algorithm</option>
+                <option value="bellmanford">Bellman-Ford Algorithm</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="vehicleType">Vehicle Type</label>
+            <select id="vehicleType" class="select-input">
+                <option value="diesel">Diesel Truck (High Emissions)</option>
+                <option value="electric">Electric Van (Low Emissions)</option>
+                <option value="hybrid">Hybrid (Medium Emissions)</option>
+            </select>
+        </div>
+
+        <!-- Route Type Selection - NEW! -->
+        <div class="input-group">
+            <label>Compare Routes</label>
+            <div class="route-type-selector">
+                <label class="radio-label">
+                    <input type="radio" name="routeType" value="both" checked>
+                    <span>Compare Both</span>
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="routeType" value="shortest">
+                    <span>Shortest Only</span>
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="routeType" value="greenest">
+                    <span>Greenest Only</span>
+                </label>
+            </div>
+        </div>
+
+        <button class="btn-primary" id="calculateBtn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M17 9L11 3V7C6 7 3 10 3 15H5C5 11 7 9 11 9V13L17 9Z"/>
+            </svg>
+            Calculate Routes
+        </button>
+
+        <button class="btn-secondary" id="resetBtn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M10 3C6 3 3 6 3 10C3 14 6 17 10 17C14 17 17 14 17 10H15C15 13 13 15 10 15C7 15 5 13 5 10C5 7 7 5 10 5V8L14 4L10 0V3Z"/>
+            </svg>
+            Reset
+        </button>
+        </div>
+
+        <!-- Results Panel (same as before) -->
+        <div class="results-panel" id="resultsPanel" style="display: grid;">
+        <!-- ... existing results panel content ... -->
+        </div>
+        
+                <!-- Results Panel -->
+                <div class="results-panel" id="resultsPanel" style="display: grid;">
+                    <h2>Route Analysis</h2>
+                    
+                    <div class="result-section">
+                        <h3 class="result-title shortest">
+                            <span class="badge shortest-badge">Shortest Path</span>
+                        </h3>
+                        <div class="result-detail">
+                            <div class="detail-item">
+                                <span>Distance:</span>
+                                <strong id="shortestDistance">-</strong>
+                            </div>
+                            <div class="detail-item">
+                                <span>Emissions:</span>
+                                <strong id="shortestEmissions">-</strong>
+                            </div>
+                            <div class="detail-item">
+                                <span>Path:</span>
+                                <span id="shortestPath" class="path-text">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-section">
+                        <h3 class="result-title greenest">
+                            <span class="badge greenest-badge">Greenest Path</span>
+                        </h3>
+                        <div class="result-detail">
+                            <div class="detail-item">
+                                <span>Distance:</span>
+                                <strong id="greenestDistance">-</strong>
+                            </div>
+                            <div class="detail-item">
+                                <span>Emissions:</span>
+                                <strong id="greenestEmissions">-</strong>
+                            </div>
+                            <div class="detail-item">
+                                <span>Path:</span>
+                                <span id="greenestPath" class="path-text">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comparison-box">
+                        <h3>Savings Analysis</h3>
+                        <div class="comparison-item">
+                            <span>Carbon Reduction:</span>
+                            <strong id="carbonSaved" class="positive">-</strong>
+                        </div>
+                        <div class="comparison-item">
+                            <span>Distance Trade-off:</span>
+                            <strong id="distanceTradeoff">-</strong>
+                        </div>
+                    </div>
+
+                    <div class="algorithm-info">
+                        <h3>Algorithm Performance</h3>
+                        <div class="perf-item">
+                            <span>Time Complexity:</span>
+                            <code id="timeComplexity">-</code>
+                        </div>
+                        <div class="perf-item">
+                            <span>Space Complexity:</span>
+                            <code id="spaceComplexity">-</code>
+                        </div>
+                        <div class="perf-item">
+                            <span>Execution Time:</span>
+                            <code id="executionTime">-</code>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Graph Visualization Area -->
+            <div class="visualization-area">
+                <div class="viz-header">
+                    <div class="legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #e74c3c;"></span>
+                            <span>Shortest Path</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #2ecc71;"></span>
+                            <span>Greenest Path</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #3498db;"></span>
+                            <span>Warehouse</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #f39c12;"></span>
+                            <span>Store</span>
+                        </div>
+                    </div>
+                    <div class="view-controls">
+                        <button class="icon-btn" id="zoomIn" title="Zoom In">+</button>
+                        <button class="icon-btn" id="zoomOut" title="Zoom Out">−</button>
+                        <button class="icon-btn" id="fitView" title="Fit to View">⊡</button>
+                    </div>
+                </div>
+                <div id="networkGraph"></div>
+                <div class="graph-footer">
+                    <div class="edge-weights-toggle">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="showEdgeWeights" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+                        <span>Show Edge Weights</span>
+                    </div>
+                    <div class="stats-mini">
+                        <span>Hover over nodes/edges for details</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Algorithm Explanation Panel -->
+        <section class="explanation-panel">
+            <div class="panel-header">
+                <h2>Data Structures & Algorithms Implementation</h2>
+                <button class="toggle-panel" id="toggleExplanation">▼</button>
+            </div>
+            <div class="panel-content" id="explanationContent">
+                <div class="algo-grid">
+                    <div class="algo-card">
+                        <h3>Weighted Graph (Adjacency List)</h3>
+                        <p>Our graph uses an <strong>Adjacency List</strong> representation with <code>O(V + E)</code> space complexity. Each edge stores two weights:</p>
+                        <ul>
+                            <li><strong>Distance:</strong> Physical length in kilometers</li>
+                            <li><strong>Emissions:</strong> Calculated as <code>Distance × RoadType × VehicleFactor</code></li>
+                        </ul>
+                        <pre><code>class WeightedGraph {
+  constructor() {
+    this.adjacencyList = new Map();
+    this.nodeMetadata = new Map();
+  }
+}</code></pre>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>Min-Priority Queue (Binary Heap)</h3>
+                        <p>Implemented a custom <strong>MinHeap</strong> for efficient extraction of minimum distance nodes:</p>
+                        <ul>
+                            <li><code>extractMin()</code>: O(log V)</li>
+                            <li><code>decreaseKey()</code>: O(log V)</li>
+                            <li>Reduces Dijkstra's complexity from O(V²) to O(E log V)</li>
+                        </ul>
+                        <pre><code>class MinPriorityQueue {
+  constructor() {
+    this.heap = [];
+    this.positionMap = new Map();
+  }
+}</code></pre>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>Dijkstra's Algorithm</h3>
+                        <p>Finds optimal paths for both distance and emissions metrics:</p>
+                        <ul>
+                            <li>Time: O((V + E) log V)</li>
+                            <li>Space: O(V)</li>
+                            <li>Supports non-negative weights only</li>
+                        </ul>
+                        <pre><code>dijkstra(graph, start, weightType) {
+  // Initialize distances and priority queue
+  // Relax edges using greedy approach
+}</code></pre>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>A* Search Algorithm</h3>
+                        <p>Optimized pathfinding using heuristic function:</p>
+                        <ul>
+                            <li>Heuristic: Straight-line distance to target</li>
+                            <li>Admissible and consistent heuristic</li>
+                            <li>Typically explores fewer nodes than Dijkstra</li>
+                        </ul>
+                        <pre><code>aStar(graph, start, goal, weightType) {
+  // f(n) = g(n) + h(n)
+  // where h(n) is Euclidean distance heuristic
+}</code></pre>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>Bellman-Ford Algorithm</h3>
+                        <p>Handles negative edge weights (e.g., regenerative braking):</p>
+                        <ul>
+                            <li>Time: O(V × E)</li>
+                            <li>Space: O(V)</li>
+                            <li>Detects negative weight cycles</li>
+                        </ul>
+                        <pre><code>bellmanFord(graph, start, weightType) {
+  // Relax all edges V-1 times
+  // Check for negative cycles
+}</code></pre>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>Hash Maps for Metadata</h3>
+                        <p>Efficient O(1) lookups for node properties:</p>
+                        <ul>
+                            <li>Coordinates for visualization</li>
+                            <li>Node types (warehouse/store/junction)</li>
+                            <li>Road characteristics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
