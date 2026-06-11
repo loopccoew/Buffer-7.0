@@ -98,39 +98,15 @@ A plain `LinkedList`-backed `Queue` used in `isReachable()` for a lightweight co
 │                           Greedy/BFS, simulation loop, disaster spawning, replanning
 ├── Grid.java               Entry point / original prototype — static 4×4 grid demo
 │                           of A* with controlled obstacle injection
-├── GridServer.java         Plain Java HTTP server — exposes pathfinding as REST API
-│                           (GET /api/state, POST /api/start|step|reset)
-└── index.html              Browser UI — connects to the Java REST API, renders the
-                            live grid, path, metrics, and incident log
 ```
 
 ---
 
 ## 🚀 Running the Project
 
-### Prerequisites
-- Java 11 or higher (uses `com.sun.net.httpserver` — no extra dependencies)
-- A modern browser (Chrome, Firefox, Edge)
-
-### Start the server
-```bash
-javac GridServer.java PathfindingLogic.java
-java GridServer
 ```
-
-You should see:
+Simply run the PathfindingLogic.java
 ```
-╔══════════════════════════════════════╗
-║  GridServer running on port 8080     ║
-║  Open index.html in your browser     ║
-╚══════════════════════════════════════╝
-```
-
-### Open the UI
-Open `index.html` directly in your browser — no additional web server needed.
-
-The status bar at the bottom turns **green** when the Java server is connected.
-
 ---
 
 ## 🔁 Simulation Flow
