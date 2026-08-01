@@ -14,7 +14,7 @@
 - [Getting Started](#getting-started)
 - [How Each DSA Works in This Project](#how-each-dsa-works-in-this-project)
 - [Vehicle Number Format](#vehicle-number-format)
-- [Screenshots](#screenshots)
+- [Algorithm Complexity Summary](#algorithm-complexity-summary)
 - [Tech Stack](#tech-stack)
 - [Team](#team)
 
