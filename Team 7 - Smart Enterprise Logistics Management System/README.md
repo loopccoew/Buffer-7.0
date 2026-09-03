@@ -179,7 +179,7 @@ mvn spring-boot:run
 ### Step 4: Open Browser
 
 ```bash
-http://localhost:7070
+http://localhost:8081
 ```
 
 (or the configured port)
